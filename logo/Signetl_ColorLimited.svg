@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 200 200"
+     role="img"
+     aria-labelledby="blackarts-signet-title blackarts-signet-desc">
+  <title id="blackarts-signet-title">Blackarts Signet — ColorLimited</title>
+  <desc id="blackarts-signet-desc">Blackarts brand mark: reduced color set for displays without gradient support</desc>
+
+  <defs>
+    <!-- Inner ring gradient: #44B4D7 → #0E88AD -->
+    <linearGradient id="innerRingGradientLimited" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#44B4D7"/>
+      <stop offset="100%" stop-color="#0E88AD"/>
+    </linearGradient>
+  </defs>
+
+  <g id="signet">
+    <!-- Central Core: solid filled circle, r=32 -->
+    <circle id="central-core"
+            cx="100" cy="100" r="32"
+            fill="#10A0CC"/>
+    <!-- Inner Concentric Ring: centerline r=52, stroke-width=16 -->
+    <circle id="inner-ring"
+            cx="100" cy="100" r="52"
+            fill="none"
+            stroke="url(#innerRingGradientLimited)"
+            stroke-width="16"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+    <!-- Outer Concentric Ring: centerline r=80, stroke-width=16 -->
+    <circle id="outer-ring"
+            cx="100" cy="100" r="80"
+            fill="none"
+            stroke="#10A0CC"
+            stroke-width="16"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+  </g>
+</svg>
