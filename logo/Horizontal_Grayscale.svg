@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 450 220"
+     role="img"
+     aria-labelledby="blackarts-logo-title blackarts-logo-desc">
+  <title id="blackarts-logo-title">Blackarts Logo — Horizontal Grayscale</title>
+  <desc id="blackarts-logo-desc">Blackarts horizontal lockup: signet on the left, blackarts wordmark on the right, grayscale</desc>
+
+  <g id="signet" transform="translate(20, 10)">
+    <!-- Central Core: solid filled circle, r=32 -->
+    <circle id="central-core"
+            cx="100" cy="100" r="32"
+            fill="#6E6E6E"/>
+    <!-- Inner Concentric Ring: centerline r=52, stroke-width=16 -->
+    <circle id="inner-ring"
+            cx="100" cy="100" r="52"
+            fill="none"
+            stroke="#6E6E6E"
+            stroke-width="16"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+    <!-- Outer Concentric Ring: centerline r=80, stroke-width=16 -->
+    <circle id="outer-ring"
+            cx="100" cy="100" r="80"
+            fill="none"
+            stroke="#6E6E6E"
+            stroke-width="16"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+  </g>
+
+  <!-- Wordmark: lowercase "blackarts", baseline aligned to bottom of outer ring (y=198), 25px tracking gap -->
+  <text id="wordmark"
+        x="233" y="198"
+        font-family="Bai Jamjuree, sans-serif"
+        font-size="44"
+        font-weight="Medium"
+        fill="#6E6E6E">blackarts</text>
+</svg>
