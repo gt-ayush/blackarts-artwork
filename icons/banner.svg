@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 400 120"
+     role="img"
+     aria-labelledby="blackarts-banner-title blackarts-banner-desc">
+  <title id="blackarts-banner-title">Blackarts Banner</title>
+  <desc id="blackarts-banner-desc">Blackarts brand banner: signet mark with blackarts wordmark</desc>
+
+  <defs>
+    <linearGradient id="coreGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67C3DF"/>
+      <stop offset="100%" stop-color="#10A0CC"/>
+    </linearGradient>
+    <linearGradient id="innerRingGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E90B8"/>
+      <stop offset="100%" stop-color="#0B6F8E"/>
+    </linearGradient>
+  </defs>
+
+  <g id="signet" transform="translate(20, 10)">
+    <circle id="central-core"
+            cx="50" cy="50" r="16"
+            fill="url(#coreGradient)"/>
+    <circle id="inner-ring"
+            cx="50" cy="50" r="26"
+            fill="none"
+            stroke="url(#innerRingGradient)"
+            stroke-width="8"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+    <circle id="outer-ring"
+            cx="50" cy="50" r="40"
+            fill="none"
+            stroke="#10A0CC"
+            stroke-width="8"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+  </g>
+
+  <text id="wordmark"
+        x="145" y="60"
+        font-family="Bai Jamjuree, sans-serif"
+        font-size="22"
+        font-weight="Medium"
+        fill="#10A0CC"
+        text-anchor="start"
+        dominant-baseline="middle">blackarts</text>
+</svg>
