@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 200 200"
+     role="img"
+     aria-labelledby="blackarts-icon-title blackarts-icon-desc">
+  <title id="blackarts-icon-title">Blackarts Logo — Grayscale</title>
+  <desc id="blackarts-icon-desc">Blackarts brand mark: all elements in grayscale #6E6E6E</desc>
+
+  <g id="mark">
+    <circle id="central-core"
+            cx="100" cy="100" r="32"
+            fill="#6E6E6E"/>
+    <circle id="inner-ring"
+            cx="100" cy="100" r="52"
+            fill="none"
+            stroke="#6E6E6E"
+            stroke-width="16"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+    <circle id="outer-ring"
+            cx="100" cy="100" r="80"
+            fill="none"
+            stroke="#6E6E6E"
+            stroke-width="16"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+  </g>
+</svg>
