@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 200 200"
+     role="img"
+     aria-labelledby="blackarts-signet-title blackarts-signet-desc">
+  <title id="blackarts-signet-title">Blackarts Signet — ColorFull</title>
+  <desc id="blackarts-signet-desc">Blackarts brand mark: solid central core gradient surrounded by two evenly spaced concentric rings</desc>
+
+  <defs>
+    <!-- Core gradient: Highlight #67C3DF to Base #10A0CC -->
+    <linearGradient id="coreGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67C3DF"/>
+      <stop offset="100%" stop-color="#10A0CC"/>
+    </linearGradient>
+    <!-- Inner ring gradient: Shadow #0E90B8 to #0B6F8E -->
+    <linearGradient id="innerRingGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E90B8"/>
+      <stop offset="100%" stop-color="#0B6F8E"/>
+    </linearGradient>
+  </defs>
+
+  <g id="signet">
+    <!-- Central Core: solid filled circle, r=32, gradient fill -->
+    <circle id="central-core"
+            cx="100" cy="100" r="32"
+            fill="url(#coreGradient)"/>
+    <!-- Inner Negative Gap: 12px void (implicit between r=40 and r=44) -->
+    <!-- Inner Concentric Ring: centerline r=52, stroke-width=16 (spans r=44–60) -->
+    <circle id="inner-ring"
+            cx="100" cy="100" r="52"
+            fill="none"
+            stroke="url(#innerRingGradient)"
+            stroke-width="16"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+    <!-- Outer Negative Gap: 12px void (implicit between r=68 and r=72) -->
+    <!-- Outer Concentric Ring: centerline r=80, stroke-width=16 (spans r=72–88) -->
+    <circle id="outer-ring"
+            cx="100" cy="100" r="80"
+            fill="none"
+            stroke="#10A0CC"
+            stroke-width="16"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+  </g>
+</svg>
